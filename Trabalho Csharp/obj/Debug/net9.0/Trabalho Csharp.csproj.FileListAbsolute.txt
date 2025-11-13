@@ -1,0 +1,14 @@
+C:\Users\Pichau\Documents\Trabalho Csharp\bin\Debug\net9.0\Trabalho Csharp.exe
+C:\Users\Pichau\Documents\Trabalho Csharp\bin\Debug\net9.0\Trabalho Csharp.deps.json
+C:\Users\Pichau\Documents\Trabalho Csharp\bin\Debug\net9.0\Trabalho Csharp.runtimeconfig.json
+C:\Users\Pichau\Documents\Trabalho Csharp\bin\Debug\net9.0\Trabalho Csharp.dll
+C:\Users\Pichau\Documents\Trabalho Csharp\bin\Debug\net9.0\Trabalho Csharp.pdb
+C:\Users\Pichau\Documents\Trabalho Csharp\obj\Debug\net9.0\Trabalho Csharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pichau\Documents\Trabalho Csharp\obj\Debug\net9.0\Trabalho Csharp.AssemblyInfoInputs.cache
+C:\Users\Pichau\Documents\Trabalho Csharp\obj\Debug\net9.0\Trabalho Csharp.AssemblyInfo.cs
+C:\Users\Pichau\Documents\Trabalho Csharp\obj\Debug\net9.0\Trabalho Csharp.csproj.CoreCompileInputs.cache
+C:\Users\Pichau\Documents\Trabalho Csharp\obj\Debug\net9.0\Trabalho Csharp.dll
+C:\Users\Pichau\Documents\Trabalho Csharp\obj\Debug\net9.0\refint\Trabalho Csharp.dll
+C:\Users\Pichau\Documents\Trabalho Csharp\obj\Debug\net9.0\Trabalho Csharp.pdb
+C:\Users\Pichau\Documents\Trabalho Csharp\obj\Debug\net9.0\Trabalho Csharp.genruntimeconfig.cache
+C:\Users\Pichau\Documents\Trabalho Csharp\obj\Debug\net9.0\ref\Trabalho Csharp.dll
